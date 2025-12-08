@@ -1,45 +1,49 @@
-name: Deploy Test Site
+name: Build and Deploy Docs
 
 on:
   push:
     branches: [ main, master ]
 
+# ДОБАВЬТЕ ЭТОТ БЛОК
+permissions:
+  contents: write  # Дает право писать в репозиторий
+  pages: write     # Дает право на GitHub Pages
+  id-token: write  # Для проверки подлинности
+
 jobs:
-  deploy:
+  build-and-deploy:
     runs-on: ubuntu-latest
+    
     steps:
     - uses: actions/checkout@v3
-    
-    - name: Create minimal site
+
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v3
+      with:
+        dotnet-version: '6.0.x'
+
+    - name: Install DocFX
+      run: dotnet tool install -g docfx
+
+    - name: Build and prepare site
       run: |
-        mkdir -p _site
-        cat > _site/index.html << 'EOF'
-        <!DOCTYPE html>
-        <html lang="en">
-        <head>
-            <meta charset="UTF-8">
-            <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <title>DocFX Documentation</title>
-            <style>
-                body { font-family: Arial, sans-serif; margin: 40px; }
-                h1 { color: #333; }
-                .success { color: green; }
-            </style>
-        </head>
-        <body>
-            <h1>🎉 DocFx Documentation</h1>
-            <p class="success">GitHub Actions workflow is working!</p>
-            <p>Next step: Fix docfx.json configuration.</p>
-            <p>Generated: $(date)</p>
-        </body>
-        </html>
-        EOF
+        # Исправляем docfx.json
+        sed -i '41s/.*/"pdf": false/' DocFX/docs/docfx.json
         
+        # Собираем
+        docfx DocFX/docs/docfx.json
+        
+        # Копируем в корень
+        rm -rf _site
+        cp -r DocFX/docs/_site .
+        
+        # Добавляем .nojekyll
         touch _site/.nojekyll
-    
+
     - name: Deploy to GitHub Pages
+      if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master'
       uses: peaceiris/actions-gh-pages@v3
       with:
-        github_token: ${{ secrets.GITHUB_TOKEN }}
+        github_token: ${{ secrets.GITHUB_TOKEN }}  # Автоматический токен
         publish_dir: ./_site
         keep_files: false
