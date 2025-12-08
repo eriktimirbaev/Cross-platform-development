@@ -39,8 +39,8 @@ jobs:
     # Шаг 5: Создаем .nojekyll файл
     - name: Add .nojekyll file
       run: |
-        touch _site/.nojekyll
-        echo "# Disable Jekyll processing for GitHub Pages" >> _site/.nojekyll
+        touch DocFX/docs/_site/.nojekyll
+        echo "# Disable Jekyll processing for GitHub Pages" >> DocFX/docs/_site/.nojekyll
 
     # Шаг 6: Деплой
     - name: Deploy to GitHub Pages
