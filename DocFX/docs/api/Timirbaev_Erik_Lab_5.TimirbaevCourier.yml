@@ -22,8 +22,12 @@ items:
   fullName: Timirbaev_Erik_Lab_5.TimirbaevCourier
   type: Class
   source:
+    remote:
+      path: DocFX/TimirbaevCourier.cs
+      branch: main
+      repo: https://github.com/eriktimirbaev/Cross-platform-development.git
     id: TimirbaevCourier
-    path: C:/Users/User/OneDrive/Desktop/Timirbaev_Erik_Lab_5/TimirbaevCourier.cs
+    path: ../TimirbaevCourier.cs
     startLine: 16
   namespace: Timirbaev_Erik_Lab_5
   summary: >-
@@ -68,8 +72,12 @@ items:
   fullName: Timirbaev_Erik_Lab_5.TimirbaevCourier.id
   type: Property
   source:
+    remote:
+      path: DocFX/TimirbaevCourier.cs
+      branch: main
+      repo: https://github.com/eriktimirbaev/Cross-platform-development.git
     id: id
-    path: C:/Users/User/OneDrive/Desktop/Timirbaev_Erik_Lab_5/TimirbaevCourier.cs
+    path: ../TimirbaevCourier.cs
     startLine: 28
   namespace: Timirbaev_Erik_Lab_5
   summary: Уникальный идентификатор курьера.
@@ -93,8 +101,12 @@ items:
   fullName: Timirbaev_Erik_Lab_5.TimirbaevCourier.firstname
   type: Property
   source:
+    remote:
+      path: DocFX/TimirbaevCourier.cs
+      branch: main
+      repo: https://github.com/eriktimirbaev/Cross-platform-development.git
     id: firstname
-    path: C:/Users/User/OneDrive/Desktop/Timirbaev_Erik_Lab_5/TimirbaevCourier.cs
+    path: ../TimirbaevCourier.cs
     startLine: 33
   namespace: Timirbaev_Erik_Lab_5
   summary: Имя курьера.
@@ -118,8 +130,12 @@ items:
   fullName: Timirbaev_Erik_Lab_5.TimirbaevCourier.surname
   type: Property
   source:
+    remote:
+      path: DocFX/TimirbaevCourier.cs
+      branch: main
+      repo: https://github.com/eriktimirbaev/Cross-platform-development.git
     id: surname
-    path: C:/Users/User/OneDrive/Desktop/Timirbaev_Erik_Lab_5/TimirbaevCourier.cs
+    path: ../TimirbaevCourier.cs
     startLine: 38
   namespace: Timirbaev_Erik_Lab_5
   summary: Фамилия курьера.
@@ -143,8 +159,12 @@ items:
   fullName: Timirbaev_Erik_Lab_5.TimirbaevCourier.age
   type: Property
   source:
+    remote:
+      path: DocFX/TimirbaevCourier.cs
+      branch: main
+      repo: https://github.com/eriktimirbaev/Cross-platform-development.git
     id: age
-    path: C:/Users/User/OneDrive/Desktop/Timirbaev_Erik_Lab_5/TimirbaevCourier.cs
+    path: ../TimirbaevCourier.cs
     startLine: 43
   namespace: Timirbaev_Erik_Lab_5
   summary: Возраст курьера (от 18 до 60 лет).
@@ -168,8 +188,12 @@ items:
   fullName: Timirbaev_Erik_Lab_5.TimirbaevCourier.phone
   type: Property
   source:
+    remote:
+      path: DocFX/TimirbaevCourier.cs
+      branch: main
+      repo: https://github.com/eriktimirbaev/Cross-platform-development.git
     id: phone
-    path: C:/Users/User/OneDrive/Desktop/Timirbaev_Erik_Lab_5/TimirbaevCourier.cs
+    path: ../TimirbaevCourier.cs
     startLine: 48
   namespace: Timirbaev_Erik_Lab_5
   summary: Номер телефона курьера (10 цифр без +7).
@@ -193,8 +217,12 @@ items:
   fullName: Timirbaev_Erik_Lab_5.TimirbaevCourier.TimirbaevCourier()
   type: Constructor
   source:
+    remote:
+      path: DocFX/TimirbaevCourier.cs
+      branch: main
+      repo: https://github.com/eriktimirbaev/Cross-platform-development.git
     id: .ctor
-    path: C:/Users/User/OneDrive/Desktop/Timirbaev_Erik_Lab_5/TimirbaevCourier.cs
+    path: ../TimirbaevCourier.cs
     startLine: 53
   namespace: Timirbaev_Erik_Lab_5
   summary: Конструктор по умолчанию. Автоматически назначает уникальный ID.
@@ -218,8 +246,12 @@ items:
   fullName: Timirbaev_Erik_Lab_5.TimirbaevCourier.CreateCourier()
   type: Method
   source:
+    remote:
+      path: DocFX/TimirbaevCourier.cs
+      branch: main
+      repo: https://github.com/eriktimirbaev/Cross-platform-development.git
     id: CreateCourier
-    path: C:/Users/User/OneDrive/Desktop/Timirbaev_Erik_Lab_5/TimirbaevCourier.cs
+    path: ../TimirbaevCourier.cs
     startLine: 59
   namespace: Timirbaev_Erik_Lab_5
   summary: >-
@@ -243,8 +275,12 @@ items:
   fullName: Timirbaev_Erik_Lab_5.TimirbaevCourier.ShowCourier()
   type: Method
   source:
+    remote:
+      path: DocFX/TimirbaevCourier.cs
+      branch: main
+      repo: https://github.com/eriktimirbaev/Cross-platform-development.git
     id: ShowCourier
-    path: C:/Users/User/OneDrive/Desktop/Timirbaev_Erik_Lab_5/TimirbaevCourier.cs
+    path: ../TimirbaevCourier.cs
     startLine: 102
   namespace: Timirbaev_Erik_Lab_5
   summary: Виртуальный метод для отображения информации о курьере в консоли.
@@ -265,8 +301,12 @@ items:
   fullName: Timirbaev_Erik_Lab_5.TimirbaevCourier.TestAutoDocsMethod(string)
   type: Method
   source:
+    remote:
+      path: DocFX/TimirbaevCourier.cs
+      branch: main
+      repo: https://github.com/eriktimirbaev/Cross-platform-development.git
     id: TestAutoDocsMethod
-    path: C:/Users/User/OneDrive/Desktop/Timirbaev_Erik_Lab_5/TimirbaevCourier.cs
+    path: ../TimirbaevCourier.cs
     startLine: 116
   namespace: Timirbaev_Erik_Lab_5
   summary: Тестовый метод для проверки автоматической документации

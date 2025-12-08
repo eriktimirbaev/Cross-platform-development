@@ -13,8 +13,12 @@ items:
   fullName: Timirbaev_Erik_Lab_5.Program
   type: Class
   source:
+    remote:
+      path: DocFX/Program.cs
+      branch: main
+      repo: https://github.com/eriktimirbaev/Cross-platform-development.git
     id: Program
-    path: C:/Users/User/OneDrive/Desktop/Timirbaev_Erik_Lab_5/Program.cs
+    path: ../Program.cs
     startLine: 11
   namespace: Timirbaev_Erik_Lab_5
   summary: Главный класс программы, содержащий точку входа.

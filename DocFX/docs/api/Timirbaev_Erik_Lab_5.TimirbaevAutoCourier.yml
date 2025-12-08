@@ -17,8 +17,12 @@ items:
   fullName: Timirbaev_Erik_Lab_5.TimirbaevAutoCourier
   type: Class
   source:
+    remote:
+      path: DocFX/TimirbaevAutoCourier.cs
+      branch: main
+      repo: https://github.com/eriktimirbaev/Cross-platform-development.git
     id: TimirbaevAutoCourier
-    path: C:/Users/User/OneDrive/Desktop/Timirbaev_Erik_Lab_5/TimirbaevAutoCourier.cs
+    path: ../TimirbaevAutoCourier.cs
     startLine: 12
   namespace: Timirbaev_Erik_Lab_5
   summary: >-
@@ -68,8 +72,12 @@ items:
   fullName: Timirbaev_Erik_Lab_5.TimirbaevAutoCourier.car_model
   type: Property
   source:
+    remote:
+      path: DocFX/TimirbaevAutoCourier.cs
+      branch: main
+      repo: https://github.com/eriktimirbaev/Cross-platform-development.git
     id: car_model
-    path: C:/Users/User/OneDrive/Desktop/Timirbaev_Erik_Lab_5/TimirbaevAutoCourier.cs
+    path: ../TimirbaevAutoCourier.cs
     startLine: 18
   namespace: Timirbaev_Erik_Lab_5
   summary: Марка автомобиля авто-курьера.
@@ -93,8 +101,12 @@ items:
   fullName: Timirbaev_Erik_Lab_5.TimirbaevAutoCourier.car_number
   type: Property
   source:
+    remote:
+      path: DocFX/TimirbaevAutoCourier.cs
+      branch: main
+      repo: https://github.com/eriktimirbaev/Cross-platform-development.git
     id: car_number
-    path: C:/Users/User/OneDrive/Desktop/Timirbaev_Erik_Lab_5/TimirbaevAutoCourier.cs
+    path: ../TimirbaevAutoCourier.cs
     startLine: 23
   namespace: Timirbaev_Erik_Lab_5
   summary: Государственный номер автомобиля.
@@ -118,8 +130,12 @@ items:
   fullName: Timirbaev_Erik_Lab_5.TimirbaevAutoCourier.CreateCourier()
   type: Method
   source:
+    remote:
+      path: DocFX/TimirbaevAutoCourier.cs
+      branch: main
+      repo: https://github.com/eriktimirbaev/Cross-platform-development.git
     id: CreateCourier
-    path: C:/Users/User/OneDrive/Desktop/Timirbaev_Erik_Lab_5/TimirbaevAutoCourier.cs
+    path: ../TimirbaevAutoCourier.cs
     startLine: 29
   namespace: Timirbaev_Erik_Lab_5
   summary: >-
@@ -144,8 +160,12 @@ items:
   fullName: Timirbaev_Erik_Lab_5.TimirbaevAutoCourier.ShowCourier()
   type: Method
   source:
+    remote:
+      path: DocFX/TimirbaevAutoCourier.cs
+      branch: main
+      repo: https://github.com/eriktimirbaev/Cross-platform-development.git
     id: ShowCourier
-    path: C:/Users/User/OneDrive/Desktop/Timirbaev_Erik_Lab_5/TimirbaevAutoCourier.cs
+    path: ../TimirbaevAutoCourier.cs
     startLine: 61
   namespace: Timirbaev_Erik_Lab_5
   summary: >-
