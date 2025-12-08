@@ -1,59 +1,44 @@
-name: Deploy DocFx
+name: Deploy Static DocFx Site
 
 on:
   push:
-    branches: [ main, master ]
-
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: "pages"
-  cancel-in-progress: true
+    branches: [ main ]
 
 jobs:
-  build:
+  deploy:
     runs-on: ubuntu-latest
-    
     steps:
     - uses: actions/checkout@v4
-
-    - name: Setup .NET
-      uses: actions/setup-dotnet@v4
-      with:
-        dotnet-version: '8.0.x'
-
-    - name: Install and build DocFx
+    
+    - name: Build DocFx
       run: |
+        # Устанавливаем DocFx
         dotnet tool install -g docfx
+        
+        # Исправляем ошибку в конфиге
         sed -i '41s/.*/"pdf": false/' DocFX/docs/docfx.json
+        
+        # Собираем
         cd DocFX/docs
         docfx docfx.json
-        # Убедимся что есть index.html
-        if [ ! -f "_site/index.html" ]; then
-          echo "<h1>DocFx Documentation</h1>" > _site/index.html
-        fi
-        # Критически важный файл
+        
+        # Подготавливаем сайт
         touch _site/.nojekyll
-        cp -r _site /github/workspace/
-
-    - name: Setup Pages
-      uses: actions/configure-pages@v4
-
-    - name: Upload artifact
-      uses: actions/upload-pages-artifact@v3
+        
+        # Проверяем что есть index.html
+        if [ ! -f "_site/index.html" ]; then
+          echo '<html><body><h1>Documentation</h1></body></html>' > _site/index.html
+        fi
+        
+        # Перемещаем в корень
+        mv _site /github/workspace/
+    
+    - name: Deploy to GitHub Pages
+      uses: peaceiris/actions-gh-pages@v4
       with:
-        path: './_site'
-
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: build
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+        github_token: ${{ secrets.GITHUB_TOKEN }}
+        publish_dir: ./_site
+        keep_files: false
+        # Явно указываем что это статический сайт
+        enable_jekyll: false
+        cname: # если есть кастомный домен
