@@ -1,0 +1,52 @@
+name: Build and Deploy Docs
+
+on:
+  push:
+    branches: [ main, master ]
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    
+    steps:
+    # Шаг 1: Получаем код из репозитория
+    - name: Checkout repository
+      uses: actions/checkout@v3
+      with:
+        fetch-depth: 0
+
+    # Шаг 2: Устанавливаем .NET
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v3
+      with:
+        dotnet-version: '6.0.x'
+
+    # Шаг 3: Устанавливаем DocFx
+    - name: Install DocFX
+      run: |
+        dotnet tool update -g docfx
+        docfx --version
+
+    # Шаг 4: Собираем документацию
+    - name: Build Documentation
+      run: |
+        cd docs  # переходим в папку docs
+        docfx docfx.json --warningsAsErrors
+        # если _site создается внутри docs 
+        mv _site ../_site 2>/dev/null || true
+        cd ..
+
+    # Шаг 5: Создаем .nojekyll файл
+    - name: Add .nojekyll file
+      run: |
+        touch _site/.nojekyll
+        echo "# Disable Jekyll processing for GitHub Pages" >> _site/.nojekyll
+
+    # Шаг 6: Деплой
+    - name: Deploy to GitHub Pages
+      if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master'
+      uses: peaceiris/actions-gh-pages@v3
+      with:
+        github_token: ${{ secrets.GITHUB_TOKEN }}
+        publish_dir: ./_site
+        keep_files: false
