@@ -1,0 +1,37 @@
+{
+  "api/Timirbaev_Erik_Lab_5.Program.html": {
+    "href": "api/Timirbaev_Erik_Lab_5.Program.html",
+    "title": "Class Program | DocFX",
+    "summary": "Class Program Namespace Timirbaev_Erik_Lab_5 Главный класс программы, содержащий точку входа. public class Program Inheritance object Program Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString()"
+  },
+  "api/Timirbaev_Erik_Lab_5.TimirbaevAutoCourier.html": {
+    "href": "api/Timirbaev_Erik_Lab_5.TimirbaevAutoCourier.html",
+    "title": "Class TimirbaevAutoCourier | DocFX",
+    "summary": "Class TimirbaevAutoCourier Namespace Timirbaev_Erik_Lab_5 Класс, представляющий авто-курьера. Наследуется от TimirbaevCourier. Добавляет информацию об автомобиле. [Serializable] public class TimirbaevAutoCourier : TimirbaevCourier Inheritance object TimirbaevCourier TimirbaevAutoCourier Inherited Members TimirbaevCourier.id TimirbaevCourier.firstname TimirbaevCourier.surname TimirbaevCourier.age TimirbaevCourier.phone TimirbaevCourier.TestAutoDocsMethod(string) object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString() Properties car_model Марка автомобиля авто-курьера. public string car_model { get; set; } Property Value string car_number Государственный номер автомобиля. public string car_number { get; set; } Property Value string Methods CreateCourier() Переопределенный метод создания курьера. Сначала вызывает базовый метод, затем запрашивает данные об автомобиле. public override void CreateCourier() ShowCourier() Переопределенный метод отображения информации. Показывает данные курьера и информацию об автомобиле. public override void ShowCourier()"
+  },
+  "api/Timirbaev_Erik_Lab_5.TimirbaevCourier.html": {
+    "href": "api/Timirbaev_Erik_Lab_5.TimirbaevCourier.html",
+    "title": "Class TimirbaevCourier | DocFX",
+    "summary": "Class TimirbaevCourier Namespace Timirbaev_Erik_Lab_5 Базовый класс, представляющий курьера. Поддерживает XML-сериализацию и наследование для авто-курьеров. [Serializable] public class TimirbaevCourier Inheritance object TimirbaevCourier Derived TimirbaevAutoCourier Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString() Constructors TimirbaevCourier() Конструктор по умолчанию. Автоматически назначает уникальный ID. public TimirbaevCourier() Properties age Возраст курьера (от 18 до 60 лет). public int age { get; set; } Property Value int firstname Имя курьера. public string firstname { get; set; } Property Value string id Уникальный идентификатор курьера. public int id { get; set; } Property Value int phone Номер телефона курьера (10 цифр без +7). public string phone { get; set; } Property Value string surname Фамилия курьера. public string surname { get; set; } Property Value string Methods CreateCourier() Виртуальный метод для создания курьера через консольный ввод. Запрашивает у пользователя данные и выполняет валидацию. public virtual void CreateCourier() ShowCourier() Виртуальный метод для отображения информации о курьере в консоли. public virtual void ShowCourier() TestAutoDocsMethod(string) Тестовый метод для проверки автоматической документации public bool TestAutoDocsMethod(string testParam) Parameters testParam string Тестовый параметр Returns bool Всегда возвращает true"
+  },
+  "api/Timirbaev_Erik_Lab_5.html": {
+    "href": "api/Timirbaev_Erik_Lab_5.html",
+    "title": "Namespace Timirbaev_Erik_Lab_5 | DocFX",
+    "summary": "Namespace Timirbaev_Erik_Lab_5 Classes Program Главный класс программы, содержащий точку входа. TimirbaevAutoCourier Класс, представляющий авто-курьера. Наследуется от TimirbaevCourier. Добавляет информацию об автомобиле. TimirbaevCourier Базовый класс, представляющий курьера. Поддерживает XML-сериализацию и наследование для авто-курьеров."
+  },
+  "docs/getting-started.html": {
+    "href": "docs/getting-started.html",
+    "title": "Getting Started | DocFX",
+    "summary": "Getting Started"
+  },
+  "docs/introduction.html": {
+    "href": "docs/introduction.html",
+    "title": "Introduction | DocFX",
+    "summary": "Introduction"
+  },
+  "index.html": {
+    "href": "index.html",
+    "title": "Лабораторная работа #5 — Курьерская служба | DocFX",
+    "summary": "Лабораторная работа #5 — Курьерская служба Описание проекта Консольное приложение для управления курьерской службой с возможностью: Добавления обычных и авто-курьеров Сохранения/загрузки данных в XML Просмотра и управления списком курьеров Структура проекта Timirbaev_Erik_Lab_5/ Program.cs - Главная программа с меню TimirbaevCourier.cs - Базовый класс курьера TimirbaevAutoCourier.cs - Класс авто-курьера TimirbaevPark.cs - Управление штатом курьеров TimirbaevUtilities.cs - Вспомогательные методы AssemblyInfo.cs - Информация о сборке App.config - Конфигурация приложения Проверка для Эрика - check Основные классы 1. TimirbaevCourier Базовый класс курьера с полями: id - уникальный идентификатор firstname, surname - имя и фамилия age - возраст phone - номер телефона 2. TimirbaevAutoCourier Наследник TimirbaevCourier с дополнительными полями: car_model - марка автомобиля car_number - государственный номер 3. TimirbaevPark Класс для управления коллекцией курьеров: Добавление/удаление курьеров Сохранение в XML файл Загрузка из XML файла 4. TimirbaevUtilities Статический класс с полезными методами: Проверка ввода чисел Валидация данных Сборка и запуск Требования: Windows 7/10/11 .NET Framework 4.7.2 Visual Studio 2019/2022 (или выше) Инструкция: Откройте файл Timirbaev_Erik_Lab_5.sln в Visual Studio Нажмите Ctrl+Shift+B для сборки проекта Нажмите F5 для запуска Пример использования Выбор команды Добавить курьера Добавить авто курьера Информация о курерах Загрузить из файла Сохранить в файл Очистить список Выход Введите номер от 0 до 6: 1 Введите имя: Иван Введите фамилию: Петров Введите возраст: 25 Введите номер телефона: +79215551212 Работа с файлами Данные сохраняются в XML формате: <ArrayOfTimirbaevCourier> <TimirbaevCourier> <id>1</id> <firstname>Иван</firstname> <surname>Петров</surname> <age>25</age> <phone>9215551212</phone> </TimirbaevCourier> </ArrayOfTimirbaevCourier> Особенности реализации Сериализация XML - для сохранения данных Наследование - AutoCourier наследуется от Courier Полиморфизм - виртуальные методы CreateCourier/ShowCourier Валидация ввода - проверка корректности данных Авторы Захаров Кирилл Николаевич, Тимирбаев Эрик Эльдарович, Тимирбаев Эрнест Эльдарович Технологии кроссплатформенной разработки Группа: АС-22-04 Дата: 01.12.2025"
+  }
+}
